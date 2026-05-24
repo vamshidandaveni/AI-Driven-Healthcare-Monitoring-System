@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Google Fit CSV data
+data/google_fit/
+
+# Secrets
+credentials.json
+secrets.json
+
+# Ignore all data files
+data/
+demo/
